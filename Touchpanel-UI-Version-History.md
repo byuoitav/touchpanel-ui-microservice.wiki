@@ -14,7 +14,7 @@
 
 [v1.0.5] -
 * Camera zoom feature
-* CSS adjustment 
+* CSS adjustments 
 * Power off volume set 
 * Button text wrapping
  
@@ -34,7 +34,8 @@
 * DO NOT DEPLOY IN PRODUCTION
 
 [v1.0.1] - 
-* Standard stable release which was our standard deployment
+* Standard deployment
+* Used in production for a couple of years
 
 [v1.0.0] - 
 * Initial Release - Most common deployed 

@@ -7,3 +7,6 @@ In the current setup, we have many differing use cases that the UI needs to acco
 > * Blueberry UI can be used but each display needs to have an control processor and sharing used (Not Preferred)
 3. Independent Audio Output (Audio Control on Start Screen or on System Use Screen) 
 > * Button appears in the bottom right corner of UI that allows for Audio to be controls independent of the system being powered on or off.
+4. Recording Button
+> * Designed to appear if system is configured to tell the QSC core to record audio from the room 
+> * Built for use cases in the Music Building and the Bell Tower

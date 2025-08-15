@@ -14,7 +14,8 @@ In the current setup, we have many differing use cases that the UI needs to acco
 > * Designed to bring up a model to show a list of options under an input. 
 > * Current use case is for set top boxes.  A set top box input can have multiple streams to pick from and the system will then send the information to the set top box to change streams. 
 > * Configuration found in the UI-Configuration>ROOM-ID>inputConfiguration and the configuration looks like this:
-```{
+```
+{
       "name": "STB1",
       "icon": "airplay",
       "subInputs": [
@@ -39,4 +40,5 @@ In the current setup, we have many differing use cases that the UI needs to acco
           "displayname": "Marriott Center"
         }
       ]
-    },```
+    },
+```

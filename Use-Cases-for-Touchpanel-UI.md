@@ -7,9 +7,88 @@ In the current setup, we have many differing use cases that the UI needs to acco
 > * Blueberry UI can be used but each display needs to have an control processor and sharing used (Not Preferred)
 3. Independent Audio Output (Audio Control on Start Screen or on System Use Screen) 
 > * Button appears in the bottom right corner of UI that allows for Audio to be controls independent of the system being powered on or off.
+> * Configuration for independent Audio Output is located in ui-configuration>ROOM-ID>preset>indepententAudioDevices
+```
+    {
+      "name": "Ballroom C",
+      "icon": "tv",
+      "displays": [
+        "D3"
+      ],
+      "shareablePresets": [
+        "Ballroom A",
+        "Ballroom B"
+      ],
+      "audioDevices": [
+        "D3"
+      ],
+      "inputs": [
+        "HDMI7",
+        "HDMI8",
+        "HDMI9",
+        "VIA3",
+        "STB3"
+      ],
+      "independentAudioDevices": [
+        "MIC5",
+        "MIC6",
+        "MICJK7",
+        "MICJK8",
+        "MICJK9",
+        "LIN3"
+      ],
+      "commands": {}
+    }
+```
 4. Recording Button
 > * Designed to appear if system is configured to tell the QSC core to record audio from the room 
 > * Built for use cases in the Music Building and the Bell Tower
+> * Configuration is in ui-configuration>ROOM-ID>Presets
+```
+    {
+      "name": "ITB 1106",
+      "displays": [
+        "D1"
+      ],
+      "icon": "videocam",
+      "cameras": [
+        {
+          "displayName": "Camera",
+          "panRight": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/pantilt/right",
+          "panLeft": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/pantilt/left",
+          "panTiltStop": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/pantilt/stop",
+          "reboot": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/reboot",
+          "stream": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/stream",
+          "tiltDown": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/pantilt/down",
+          "tiltUp": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/pantilt/up",
+          "zoomIn": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/zoom/in",
+          "zoomOut": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/zoom/out",
+          "zoomStop": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/zoom/stop",
+          "presets": [
+            {
+              "displayName": "Room",
+              "savePreset": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/savePreset/0",
+              "setPreset": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/preset/0"
+            }
+          ]
+        }
+      ],
+      "audioDevices": [
+        "D1"
+      ],
+      "inputs": [
+        "PC1",
+        "ATV1",
+        "HDMI1"
+      ],
+      "independentAudioDevices": null,
+      "recording": {
+        "start": "http://localhost:8016/10.5.34.167/ITB1101JACK1/volume/mute",
+        "stop": "http://localhost:8016/10.5.34.167/ITB1101JACK1/volume/unmute",
+        "maxTime": 120
+      }
+    }
+```
 5. Set Top Boxes
 > * Designed to bring up a model to show a list of options under an input. 
 > * Current use case is for set top boxes.  A set top box input can have multiple streams to pick from and the system will then send the information to the set top box to change streams. 

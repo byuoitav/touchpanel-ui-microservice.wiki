@@ -7,3 +7,4 @@ Useful Links:
 |Site|Description|
 |---|---|
 [Touchpanel UI Version History](https://github.com/byuoitav/touchpanel-ui-microservice/wiki/Touchpanel-UI-Version-History)|Full Version History of Touchpanel UI|
+[Use Cases for Touchpanel UI](https://github.com/byuoitav/touchpanel-ui-microservice/wiki/Use-Cases-for-Touchpanel-UI)|Different UI use cases|

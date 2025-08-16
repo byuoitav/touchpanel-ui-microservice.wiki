@@ -1,5 +1,10 @@
 In the current setup, we have many differing use cases that the UI needs to account for.  These use cases are documented here so that we can capture them and share them as additional use cases arise.  
 
+### Current UIs
+* Blueberry - Designed for single screen rooms.  Sharing for active classrooms only exists in blueberry.
+* Cherry - Multiple screen setup and scales to different sizes.  Recording and Camera Control are only available in Cherry.
+
+### Use Cases
 1. Standard Rooms (1 display, multiple HDMI inputs)
 > * This is the basic standard that is the majority of uses cases
 2. Multiple Display Rooms (2-9+ displays, multiple HDMI inputs per display)

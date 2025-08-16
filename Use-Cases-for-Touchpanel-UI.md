@@ -51,28 +51,6 @@ In the current setup, we have many differing use cases that the UI needs to acco
         "D1"
       ],
       "icon": "videocam",
-      "cameras": [
-        {
-          "displayName": "Camera",
-          "panRight": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/pantilt/right",
-          "panLeft": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/pantilt/left",
-          "panTiltStop": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/pantilt/stop",
-          "reboot": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/reboot",
-          "stream": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/stream",
-          "tiltDown": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/pantilt/down",
-          "tiltUp": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/pantilt/up",
-          "zoomIn": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/zoom/in",
-          "zoomOut": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/zoom/out",
-          "zoomStop": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/zoom/stop",
-          "presets": [
-            {
-              "displayName": "Room",
-              "savePreset": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/savePreset/0",
-              "setPreset": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/preset/0"
-            }
-          ]
-        }
-      ],
       "audioDevices": [
         "D1"
       ],
@@ -120,4 +98,53 @@ In the current setup, we have many differing use cases that the UI needs to acco
         }
       ]
     },
+```
+6. Camera Controls
+> * Camera controls is only available in Cherry
+> * Camera control information is located in the ui-configuration which contains links to the aver service
+> * location of the configuration ui-configuration>ROOM-ID>presets
+```
+    {
+      "name": "ITB 1106",
+      "displays": [
+        "D1"
+      ],
+      "icon": "videocam",
+      "cameras": [
+        {
+          "displayName": "Camera",
+          "panRight": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/pantilt/right",
+          "panLeft": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/pantilt/left",
+          "panTiltStop": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/pantilt/stop",
+          "reboot": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/reboot",
+          "stream": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/stream",
+          "tiltDown": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/pantilt/down",
+          "tiltUp": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/pantilt/up",
+          "zoomIn": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/zoom/in",
+          "zoomOut": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/zoom/out",
+          "zoomStop": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/zoom/stop",
+          "presets": [
+            {
+              "displayName": "Room",
+              "savePreset": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/savePreset/0",
+              "setPreset": "https://aver.av.byu.edu/v1/Pro520/ITB-1106-CAM1.byu.edu:52381/preset/0"
+            }
+          ]
+        }
+      ],
+      "audioDevices": [
+        "D1"
+      ],
+      "inputs": [
+        "PC1",
+        "ATV1",
+        "HDMI1"
+      ],
+      "independentAudioDevices": null,
+      "recording": {
+        "start": "http://localhost:8016/10.5.34.167/ITB1101JACK1/volume/mute",
+        "stop": "http://localhost:8016/10.5.34.167/ITB1101JACK1/volume/unmute",
+        "maxTime": 120
+      }
+    }
 ```

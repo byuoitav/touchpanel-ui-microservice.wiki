@@ -153,3 +153,40 @@ In the current setup, we have many differing use cases that the UI needs to acco
       }
     }
 ```
+7. Audio Groupings
+> * A configuration that allows for grouping audio devices by use.  This is flexiable and implemented in the ui-configuration
+> * This was implemented for rooms that have church that have different microphone requirements.
+> * Configuration is found in ui-configuration>presets>audioGroups
+```
+ "presets": [
+    {
+      "name": "Podium",
+      "icon": "videocam",
+      "displays": [
+        "D1",
+        "D2"
+      ],
+      "audioDevices": [
+        "D1",
+        "D2"
+      ],
+      "inputs": [
+        "PC1",
+        "PC2",
+        "HDMI1",
+        "HDMI2"
+      ],
+      "independentAudioDevices": [
+        "MIC1",
+        "MIC2",
+        "MIC3"
+      ],
+      "audioGroups": {
+        "Church": [
+          "MIC12",
+          "MIC18",
+          "MIC14"
+        ]
+      },
+...
+```

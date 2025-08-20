@@ -72,7 +72,7 @@ In the current setup, we have many differing use cases that the UI needs to acco
       }
     }
 ```
-5. SubInputs(Set Top Box or Visionary Solutions) 
+5. SubInputs (Set Top Box or Visionary Solutions) 
 > * Designed to bring up a model to show a list of options under an input. 
 > * Current use case is for set top boxes.  A set top box input can have multiple streams to pick from and the system will then send the information to the set top box to change streams. 
 > * Multiple inputs can be added to visionary solutions rooms as video distribution system of sub inputs. ESC microscopes are setup this way.

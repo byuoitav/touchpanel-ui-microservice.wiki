@@ -72,9 +72,10 @@ In the current setup, we have many differing use cases that the UI needs to acco
       }
     }
 ```
-5. Set Top Boxes
+5. SubInputs(Set Top Box or Visionary Solutions) 
 > * Designed to bring up a model to show a list of options under an input. 
 > * Current use case is for set top boxes.  A set top box input can have multiple streams to pick from and the system will then send the information to the set top box to change streams. 
+> * Multiple inputs can be added to visionary solutions rooms as video distribution system of sub inputs. ESC microscopes are setup this way.
 > * Configuration found in the UI-Configuration>ROOM-ID>inputConfiguration and the configuration looks like this:
 ```
 {
@@ -103,6 +104,54 @@ In the current setup, we have many differing use cases that the UI needs to acco
         }
       ]
     },
+```
+```
+  "inputConfiguration": [
+    {
+      "icon": "settings_input_hdmi",
+      "name": "HDMI1"
+    },
+    {
+      "icon": "input",
+      "name": "HDMI2"
+    },
+    {
+      "name": "OF1",
+      "icon": "airplay",
+      "subInputs": [
+        {
+          "name": "MS1",
+          "icon": "airplay",
+          "displayname": "A106"
+        },
+        {
+          "name": "MS2",
+          "icon": "airplay",
+          "displayname": "A110"
+        },
+        {
+          "name": "MS3",
+          "icon": "airplay",
+          "displayname": "A112"
+        },
+        {
+          "name": "MS4",
+          "icon": "airplay",
+          "displayname": "A116"
+        },
+        {
+          "name": "MS5",
+          "icon": "airplay",
+          "displayname": "A118"
+        },
+        {
+          "name": "MS6",
+          "icon": "airplay",
+          "displayname": "A120"
+        }
+      ]
+    }
+  ],
 ```
 6. Camera Controls
 > * Camera controls is only available in Cherry

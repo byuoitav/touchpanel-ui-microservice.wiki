@@ -237,7 +237,7 @@ In the current setup, we have many differing use cases that the UI needs to acco
           "MIC14"
         ]
       },
-...
+```
 8. Hidden Displays
 > * A configuration that hides a display from showing on the UI
 > * This was implemented in the MB where the Clevertouch display is the video switcher with an HDMI output to the projector and the projector needing to be powered on/off with the system.

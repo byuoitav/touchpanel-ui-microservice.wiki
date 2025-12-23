@@ -4,6 +4,8 @@ In the current setup, we have many differing use cases that the UI needs to acco
 * Blueberry - Designed for single screen rooms.  Sharing for active classrooms only exists in blueberry.
 * Cherry - Multiple screen setup and scales to different sizes.  Recording and Camera Control are only available in Cherry.
 
+**note the help request availability times is hard coded in the JS in the Cherry UI and it is in a Couch document for Blueberry under ui_config/blueberry (lowercase so it is at the end alphabetically)
+
 ### Use Cases
 1. Standard Rooms (1 display, multiple HDMI inputs)
 > * This is the basic standard that is the majority of uses cases
